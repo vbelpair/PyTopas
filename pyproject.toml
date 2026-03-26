@@ -1,0 +1,11 @@
+[project]
+name = "topas"
+version = "0.1.0"
+description = "TOPAS Monte Carlo Python Tools"
+requires-python = ">=3.9"
+
+[project.urls]
+"Homepage" = "https://github.com/vbelpair/FWO_TARE_MonteCarlo"
+
+[tool.setuptools.packages.find]
+where = ["src"]

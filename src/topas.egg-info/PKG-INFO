@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: topas
+Version: 0.1.0
+Summary: TOPAS Monte Carlo Python Tools
+Project-URL: Homepage, https://github.com/vbelpair/FWO_TARE_MonteCarlo
+Requires-Python: >=3.9

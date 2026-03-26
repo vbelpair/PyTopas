@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (you can be selective here)
+data/
+data/raw/
+data/simulated/
+data/processed/
+data/external/*.dcm
+data/**/*.npy
+data/**/*.npz
+*.mhd
+*.raw
+docs/
+tests/
+
+# TOPAS output
+*.root
+*.phsp
+*.dat
+output/
+results/
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# other folders
+/topas
+/scripts
+/notebooks
+/DistributedParticles
